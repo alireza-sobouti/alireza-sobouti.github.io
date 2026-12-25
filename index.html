@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -11,6 +12,8 @@
           content="Personal academic website of Alireza Sobouti, researcher in satellite geodesy, satellite gravimetry, hydrology and InSAR.">
 
     <style>
+
+        /* ================= GENERAL ================= */
 
         * {
             box-sizing: border-box;
@@ -34,6 +37,17 @@
             padding: 0 30px;
         }
 
+        a {
+            color: #0369a1;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ================= NAVIGATION ================= */
+
         nav {
             border-bottom: 1px solid #e2e8f0;
             padding: 18px 0;
@@ -56,8 +70,26 @@
             color: #0284c7;
         }
 
-        header {
-            padding: 75px 0 50px;
+        /* ================= PROFILE ================= */
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 65px 0 55px;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-photo {
+            width: 210px;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.10);
         }
 
         h1 {
@@ -71,13 +103,15 @@
         .position {
             font-size: 19px;
             color: #475569;
-            margin: 12px 0;
+            margin: 15px 0;
         }
 
         .interests {
             color: #0369a1;
             font-size: 16px;
         }
+
+        /* ================= SECTIONS ================= */
 
         section {
             margin-bottom: 55px;
@@ -101,14 +135,7 @@
             margin: 8px 0;
         }
 
-        a {
-            color: #0369a1;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
+        /* ================= TIMELINE ================= */
 
         .timeline {
             border-left: 2px solid #dbe5ed;
@@ -148,6 +175,8 @@
             margin-bottom: 24px;
         }
 
+        /* ================= FOOTER ================= */
+
         footer {
             border-top: 1px solid #e2e8f0;
             padding: 25px 0;
@@ -156,63 +185,107 @@
             text-align: center;
         }
 
+        /* ================= MOBILE ================= */
+
         @media (max-width: 650px) {
 
             .container {
                 padding: 0 20px;
             }
 
+            .profile-header {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 25px;
+                padding: 40px 0 35px;
+            }
+
+            .profile-photo {
+                width: 170px;
+                height: 170px;
+            }
+
             h1 {
                 font-size: 34px;
             }
 
-            header {
-                padding: 45px 0 35px;
+            .position {
+                font-size: 17px;
+            }
+
+            .interests {
+                font-size: 14px;
             }
 
             nav .container {
                 gap: 15px;
+                justify-content: center;
             }
 
             nav a {
                 font-size: 14px;
             }
+
+            h2 {
+                font-size: 23px;
+            }
+
         }
 
     </style>
+
 </head>
 
 <body>
 
+    <!-- ================= NAVIGATION ================= -->
+
     <nav>
         <div class="container">
+
             <a href="#about">About</a>
             <a href="#timeline">Timeline</a>
             <a href="#research">Research</a>
             <a href="#education">Education</a>
             <a href="#teaching">Teaching</a>
             <a href="#contact">Contact</a>
+
         </div>
     </nav>
 
     <main class="container">
 
-        <header>
+        <!-- ================= PROFILE ================= -->
 
-            <h1>Alireza Sobouti, PhD</h1>
+        <header class="profile-header">
 
-            <p class="position">
-                Research Associate<br>
-                Institute of Geodesy, University of Stuttgart
-            </p>
+            <div class="profile-info">
 
-            <p class="interests">
-                Satellite Geodesy &nbsp;·&nbsp;
-                Satellite Gravimetry &nbsp;·&nbsp;
-                Hydrology &nbsp;·&nbsp; InSAR
-            </p>
+                <h1>Alireza Sobouti, PhD</h1>
+
+                <p class="position">
+                    Research Associate<br>
+                    Institute of Geodesy<br>
+                    University of Stuttgart, Germany
+                </p>
+
+                <p class="interests">
+                    Satellite Geodesy &nbsp;·&nbsp;
+                    Satellite Gravimetry &nbsp;·&nbsp;
+                    Hydrology &nbsp;·&nbsp; InSAR
+                </p>
+
+            </div>
+
+            <img src="profile.png"
+                 alt="Alireza Sobouti"
+                 class="profile-photo"
+                 width="210"
+                 height="210">
 
         </header>
+
+        <!-- ================= ABOUT ME ================= -->
 
         <section id="about">
 
@@ -235,6 +308,8 @@
 
         </section>
 
+        <!-- ================= ACADEMIC TIMELINE ================= -->
+
         <section id="timeline">
 
             <h2>Academic Timeline</h2>
@@ -242,130 +317,193 @@
             <div class="timeline">
 
                 <div class="event">
+
                     <div class="date">November 2026</div>
+
                     <h3>ISSI MAGIC-EL Kick-off Meeting</h3>
+
                     <div class="details">
                         International Space Science Institute
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">Winter Semester 2026/27</div>
-                    <h3>Teaching in Physical Geodesy and Reference Systems</h3>
+
+                    <h3>
+                        Teaching in Physical Geodesy and Reference Systems
+                    </h3>
+
                     <div class="details">
                         University of Stuttgart, Germany
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">2026</div>
+
                     <h3>PhD in Geodesy</h3>
+
                     <div class="details">
                         University of Tehran, Iran
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">August 2025 – Present</div>
+
                     <h3>Research Associate</h3>
+
                     <div class="details">
-                        Institute of Geodesy, University of Stuttgart,
-                        Germany
+                        Institute of Geodesy,
+                        University of Stuttgart, Germany
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">May 2023 – May 2025</div>
+
                     <h3>Research Associate</h3>
+
                     <div class="details">
                         Ludwig Maximilian University of Munich,
                         Germany
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">October 2022</div>
+
                     <h3>Visiting Researcher</h3>
+
                     <div class="details">
                         Ludwig Maximilian University of Munich,
                         Germany
                     </div>
+
                 </div>
 
                 <div class="event">
+
                     <div class="date">2014</div>
+
                     <h3>MSc in Geodesy</h3>
+
                     <div class="details">
                         University of Tehran, Iran
                     </div>
+
                 </div>
 
             </div>
 
         </section>
+
+        <!-- ================= RESEARCH ================= -->
 
         <section id="research">
 
             <h2>Research Interests</h2>
 
             <ul>
+
                 <li>Satellite Gravimetry and GRACE/GRACE-FO</li>
+
                 <li>Next-Generation Gravity Missions</li>
+
                 <li>Terrestrial Water Storage</li>
+
                 <li>Runoff–Storage Relationships</li>
-                <li>Interferometric Synthetic Aperture Radar (InSAR)</li>
+
+                <li>
+                    Interferometric Synthetic Aperture Radar (InSAR)
+                </li>
+
                 <li>Land Subsidence and Surface Deformation</li>
+
                 <li>Bayesian Inversion and Time Series Analysis</li>
+
             </ul>
 
         </section>
+
+        <!-- ================= EDUCATION ================= -->
 
         <section id="education">
 
             <h2>Education</h2>
 
             <div class="item">
+
                 <h3>PhD in Geodesy</h3>
+
                 <div class="details">
                     University of Tehran, Iran · 2026
                 </div>
+
             </div>
 
             <div class="item">
+
                 <h3>MSc in Geodesy</h3>
+
                 <div class="details">
                     University of Tehran, Iran · 2014
                 </div>
+
             </div>
 
             <div class="item">
+
                 <h3>BSc in Surveying Engineering</h3>
+
                 <div class="details">
                     University of Zanjan, Iran
                 </div>
+
             </div>
 
         </section>
+
+        <!-- ================= TEACHING ================= -->
 
         <section id="teaching">
 
             <h2>Teaching</h2>
 
             <div class="item">
+
                 <h3>Physical Geodesy</h3>
+
                 <div class="details">
                     Teaching Assistant · University of Stuttgart
                 </div>
+
             </div>
 
             <div class="item">
+
                 <h3>Reference Systems</h3>
+
                 <div class="details">
                     Teaching Assistant · University of Stuttgart
                 </div>
+
             </div>
 
         </section>
+
+        <!-- ================= CONTACT ================= -->
 
         <section id="contact">
 
@@ -378,7 +516,9 @@
             </p>
 
             <p>
-                <a href="https://github.com/alireza-sobouti">
+                <a href="https://github.com/alireza-sobouti"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     GitHub
                 </a>
             </p>
@@ -387,8 +527,12 @@
 
     </main>
 
+    <!-- ================= FOOTER ================= -->
+
     <footer>
+
         © 2026 Alireza Sobouti
+
     </footer>
 
 </body>
