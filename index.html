@@ -1,533 +1,291 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Alireza Sobouti | Satellite Geodesy</title>
-
-    <meta name="description"
-          content="Personal academic website of Alireza Sobouti, researcher in Hydrogeodesy, satellite gravimetry, InSAR.">
-
-    <style>
-
-        /* ================= GENERAL ================= */
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: #ffffff;
-            color: #334155;
-            line-height: 1.8;
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: auto;
-            padding: 0 30px;
-        }
-
-        a {
-            color: #0369a1;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        /* ================= NAVIGATION ================= */
-
-        nav {
-            border-bottom: 1px solid #e2e8f0;
-            padding: 18px 0;
-            background: white;
-        }
-
-        nav .container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 25px;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #334155;
-            font-size: 15px;
-        }
-
-        nav a:hover {
-            color: #0284c7;
-        }
-
-        /* ================= PROFILE ================= */
-
-        .profile-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 40px;
-            padding: 65px 0 55px;
-        }
-
-        .profile-info {
-            flex: 1;
-        }
-
-        .profile-photo {
-            width: 210px;
-            height: 210px;
-            object-fit: cover;
-            border-radius: 16px;
-            box-shadow: 0 4px 18px rgba(0,0,0,0.10);
-        }
-
-        h1 {
-            font-size: 44px;
-            font-weight: 600;
-            color: #102a43;
-            margin: 0;
-            line-height: 1.3;
-        }
-
-        .position {
-            font-size: 19px;
-            color: #475569;
-            margin: 15px 0;
-        }
-
-        .interests {
-            color: #0369a1;
-            font-size: 16px;
-        }
-
-        /* ================= SECTIONS ================= */
-
-        section {
-            margin-bottom: 55px;
-        }
-
-        h2 {
-            font-size: 25px;
-            color: #102a43;
-            border-bottom: 1px solid #e2e8f0;
-            padding-bottom: 10px;
-            margin-bottom: 25px;
-        }
-
-        h3 {
-            font-size: 17px;
-            color: #1e293b;
-            margin: 0;
-        }
-
-        p {
-            margin: 8px 0;
-        }
-
-        /* ================= TIMELINE ================= */
-
-        .timeline {
-            border-left: 2px solid #dbe5ed;
-            margin-left: 8px;
-            padding-left: 28px;
-        }
-
-        .event {
-            position: relative;
-            margin-bottom: 30px;
-        }
-
-        .event::before {
-            content: "";
-            position: absolute;
-            left: -35px;
-            top: 8px;
-            width: 12px;
-            height: 12px;
-            background: #0369a1;
-            border-radius: 50%;
-        }
-
-        .date {
-            font-size: 14px;
-            font-weight: 600;
-            color: #0369a1;
-            margin-bottom: 3px;
-        }
-
-        .details {
-            font-size: 15px;
-            color: #64748b;
-        }
-
-        .item {
-            margin-bottom: 24px;
-        }
-
-        /* ================= FOOTER ================= */
-
-        footer {
-            border-top: 1px solid #e2e8f0;
-            padding: 25px 0;
-            color: #64748b;
-            font-size: 13px;
-            text-align: center;
-        }
-
-        /* ================= MOBILE ================= */
-
-        @media (max-width: 650px) {
-
-            .container {
-                padding: 0 20px;
-            }
-
-            .profile-header {
-                flex-direction: column-reverse;
-                text-align: center;
-                gap: 25px;
-                padding: 40px 0 35px;
-            }
-
-            .profile-photo {
-                width: 170px;
-                height: 170px;
-            }
-
-            h1 {
-                font-size: 34px;
-            }
-
-            .position {
-                font-size: 17px;
-            }
-
-            .interests {
-                font-size: 14px;
-            }
-
-            nav .container {
-                gap: 15px;
-                justify-content: center;
-            }
-
-            nav a {
-                font-size: 14px;
-            }
-
-            h2 {
-                font-size: 23px;
-            }
-
-        }
-
-    </style>
-
-</head>
-
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alireza Sobouti | Hydrogeodesy</title>
+<meta name="description" content="Alireza Sobouti, University of Stuttgart. Hydrogeodesy, satellite gravimetry and InSAR. Research, teaching, publications and personal blog.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f3b;background:#fff;font:16px/1.6 system-ui,sans-serif;--sea:#096d69;--line:#d6e2e1;--gray:#526774}
+a{color:var(--sea);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}a:focus-visible,button:focus-visible{outline:3px solid #c18142;outline-offset:3px}
+.wrap{width:min(1100px,91%);margin:auto}nav,nav div,.row,footer,.filters{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav,footer,.row{justify-content:space-between}nav{padding:21px 0;font-size:14px}nav a{color:inherit}nav>a{font:bold 20px Georgia;letter-spacing:-.5px}nav>a span{color:var(--sea)}
+h1,h2,h3,p{margin:0}h1,h2,.entry strong{font-family:Georgia,serif;font-weight:400;line-height:1.13}
+h1{font-size:clamp(39px,5vw,65px);letter-spacing:-.045em;margin:10px 0}h1 small{font-size:.46em;letter-spacing:0}
+h2{font-size:clamp(30px,4vw,39px);letter-spacing:-1px;margin-bottom:12px}
+.hero{background:#f1f7f6;position:relative;overflow:hidden;border-block:1px solid #e2ece9}
+.hero svg{position:absolute;height:100%;width:48%;right:0;top:0;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 36%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 26%;align-items:center;gap:8%;padding:50px 0}
+img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 6px #ffffffcc}
+.label,time,.count{font:600 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px;color:var(--sea)}
+.bio{max-width:670px;margin-top:20px;line-height:1.75}.sub{color:var(--gray);font-size:15px}
+section{padding:43px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}
+.degrees{display:grid;grid-template-columns:repeat(3,1fr);margin-top:24px;gap:26px}
+.degree{display:block;border-top:2px solid #aacdc7;padding:15px 0 2px}
+.degree:hover{border-color:var(--sea)}
+.degree b{display:block;color:#192f3b;font:normal 22px/1.3 Georgia,serif;margin:6px 0}
+.degree time{font-size:14px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #cbd9d9;padding:9px 13px;border-radius:7px;max-width:100%}button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+.filters{gap:8px;margin:17px 0;font-size:14px}.filters button{border-radius:22px;padding:7px 14px}.row input{width:220px}.count{color:var(--gray)}
+.year{font:normal 28px Georgia;margin:30px 0 10px}.entry{display:grid;grid-template-columns:155px 1fr auto;gap:22px;padding:22px 0;border-top:1px solid var(--line);position:relative}
+.entry strong{display:block;font-size:23px;margin:3px 0 6px;color:#192f3b;line-height:1.28}.entry time{color:var(--gray);letter-spacing:0}.entry:before{content:"";position:absolute;left:152px;top:31px;width:7px;height:7px;border-radius:50%;background:var(--sea);box-shadow:0 0 0 4px white}
+.entry:after{content:"";position:absolute;left:155px;top:0;bottom:0;border-left:1px solid var(--line);z-index:-1}
+.links{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;margin-top:10px}.entry>a{font-size:21px}
+.story{background:#fbf6ee;border-radius:12px;padding:30px;margin-top:20px}.story .label{color:#92572b}
+.story h3{font:normal 29px/1.3 Georgia;margin:8px 0}.story p{max-width:650px;margin-bottom:14px}
+article{max-width:765px;margin:52px auto;min-height:54vh}article h1{font-size:clamp(33px,4vw,49px);margin:18px 0}
+article .body{white-space:pre-wrap;overflow-wrap:anywhere;font:20px/1.75 Georgia,serif;margin:26px 0}article aside{border-top:1px solid var(--line);margin-top:32px;padding:22px 0}article aside a{display:block;margin:10px 0}
+footer{padding:34px 0 50px;font-size:14px}#contact a{margin-right:15px}
+[hidden]{display:none!important}
+@media(max-width:740px){nav,nav div{gap:13px;font-size:13px}nav{padding:14px 0}.hero .wrap{display:flex;flex-direction:column-reverse;align-items:start;padding:28px 0;gap:22px}.hero svg{height:190px;width:80%}img{width:142px}.label{letter-spacing:.6px}.row{gap:8px}.entry{display:block;padding:18px 0}.entry:before,.entry:after,.entry>a{display:none}.entry strong{font-size:21px}.entry time{display:block;margin-bottom:4px}section{padding:30px 0}.story{padding:22px}.row input{width:57%}.degrees{grid-template-columns:1fr;gap:14px}.degree{padding:9px 0}.degree b{margin:2px 0}.filters button{font-size:13px;padding:6px 11px}}
+.profiles{display:flex;align-items:center;gap:6px 21px;flex-wrap:wrap;margin-top:20px;font-size:14px;font-weight:600}
+.profiles a{display:inline-flex;align-items:center;min-height:36px;gap:6px}
+.profiles a:after{content:"";width:9px;height:9px;background:currentColor;clip-path:polygon(15% 0,100% 0,100% 85%,83% 85%,83% 29%,12% 100%,0 88%,71% 17%,15% 17%)}
+@media(max-width:740px){.profiles{gap:4px 18px}.profiles a{min-height:42px}}
+</style></head>
 <body>
-
-    <!-- ================= NAVIGATION ================= -->
-
-    <nav>
-        <div class="container">
-
-            <a href="#about">About</a>
-            <a href="#timeline">Timeline</a>
-            <a href="#research">Research</a>
-            <a href="#education">Education</a>
-            <a href="#teaching">Teaching</a>
-            <a href="#contact">Contact</a>
-
-        </div>
-    </nav>
-
-    <main class="container">
-
-        <!-- ================= PROFILE ================= -->
-
-        <header class="profile-header">
-
-            <div class="profile-info">
-
-                <h1>Alireza Sobouti, PhD</h1>
-
-                <p class="position">
-                    Research Associate<br>
-                    Institute of Geodesy<br>
-                    University of Stuttgart, Germany
-                </p>
-
-                <p class="interests">
-                    Hydrogeodesy &nbsp;·&nbsp;
-                    Satellite Gravimetry &nbsp;·&nbsp;
-                    InSAR
-                </p>
-
-            </div>
-
-            <img src="profile.png"
-                 alt="Alireza Sobouti"
-                 class="profile-photo"
-                 width="210"
-                 height="210">
-
-        </header>
-
-        <!-- ================= ABOUT ME ================= -->
-
-        <section id="about">
-
-            <h2>About Me</h2>
-
-            <p>
-                My research focuses on understanding changes in the spatial and temporal distribution of water on Earth using satellite geodetic techniques.
-                I develop mathematical models to describe and predict these changes, 
-                with the aim of improving our understanding of hydrological processes and supporting sustainable water resources management.
-            </p>
-
-           
-
-        </section>
-
-        <!-- ================= ACADEMIC TIMELINE ================= -->
-
-        <section id="timeline">
-
-            <h2>Academic Timeline</h2>
-
-            <div class="timeline">
-
-                <div class="event">
-
-                    <div class="date">November 2026</div>
-
-                    <h3>ISSI MAGIC-EL Kick-off Meeting</h3>
-
-                    <div class="details">
-                        International Space Science Institute
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">Winter Semester 2026/27</div>
-
-                    <h3>
-                        Teaching in Physical Geodesy and Reference Systems
-                    </h3>
-
-                    <div class="details">
-                        University of Stuttgart, Germany
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">2026</div>
-
-                    <h3>PhD in Geodesy</h3>
-
-                    <div class="details">
-                        University of Tehran, Iran
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">August 2025 – Present</div>
-
-                    <h3>Research Associate</h3>
-
-                    <div class="details">
-                        Institute of Geodesy,
-                        University of Stuttgart, Germany
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">May 2023 – May 2025</div>
-
-                    <h3>Research Associate</h3>
-
-                    <div class="details">
-                        Ludwig Maximilian University of Munich,
-                        Germany
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">October 2022</div>
-
-                    <h3>Visiting Researcher</h3>
-
-                    <div class="details">
-                        Ludwig Maximilian University of Munich,
-                        Germany
-                    </div>
-
-                </div>
-
-                <div class="event">
-
-                    <div class="date">2014</div>
-
-                    <h3>MSc in Geodesy</h3>
-
-                    <div class="details">
-                        University of Tehran, Iran
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ================= RESEARCH ================= -->
-
-        <section id="research">
-
-            <h2>Research Interests</h2>
-
-            <ul>
-
-                <li>Satellite Gravimetry and GRACE/GRACE-FO</li>
-
-                <li>Next-Generation Gravity Missions</li>
-
-                <li>Terrestrial Water Storage</li>
-
-                <li>Runoff–Storage Relationships</li>
-
-                <li>
-                    Interferometric Synthetic Aperture Radar (InSAR)
-                </li>
-
-                <li>Land Subsidence and Surface Deformation</li>
-
-                <li>Bayesian Inversion and Time Series Analysis</li>
-
-            </ul>
-
-        </section>
-
-        <!-- ================= EDUCATION ================= -->
-
-        <section id="education">
-
-            <h2>Education</h2>
-
-            <div class="item">
-
-                <h3>PhD in Geodesy</h3>
-
-                <div class="details">
-                    University of Tehran, Iran · 2026
-                </div>
-
-            </div>
-
-            <div class="item">
-
-                <h3>MSc in Geodesy</h3>
-
-                <div class="details">
-                    University of Tehran, Iran · 2014
-                </div>
-
-            </div>
-
-            <div class="item">
-
-                <h3>BSc in Surveying Engineering</h3>
-
-                <div class="details">
-                    University of Zanjan, Iran
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ================= TEACHING ================= -->
-
-        <section id="teaching">
-
-            <h2>Teaching</h2>
-
-            <div class="item">
-
-                <h3>Physical Geodesy</h3>
-
-                <div class="details">
-                    Teaching Assistant · University of Stuttgart
-                </div>
-
-            </div>
-
-            <div class="item">
-
-                <h3>Reference Systems</h3>
-
-                <div class="details">
-                    Teaching Assistant · University of Stuttgart
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ================= CONTACT ================= -->
-
-        <section id="contact">
-
-            <h2>Contact</h2>
-
-            <p>
-                Institute of Geodesy<br>
-                University of Stuttgart<br>
-                Stuttgart, Germany
-            </p>
-
-            <p>
-                <a href="https://github.com/alireza-sobouti"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub
-                </a>
-            </p>
-
-        </section>
-
-    </main>
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        © 2026 Alireza Sobouti
-
-    </footer>
-
-</body>
-
-</html>
+<nav class="wrap"><a href="#about">Alireza Sobouti<span>.</span></a><div><a href="#about">About</a><a href="#education">Education</a><a href="#activity">Activity</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div></nav>
+<main id="home">
+<div class="hero" id="about">
+<svg viewBox="0 0 510 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#bfdad5" stroke-width=".85"></svg>
+<div class="wrap"><div>
+<div class="label">Hydrogeodesy · Satellite Gravimetry · InSAR</div>
+<h1>Alireza Sobouti<small>, PhD</small></h1>
+<p class="sub">Research Associate · Institute of Geodesy · University of Stuttgart</p>
+<p class="bio">My research focuses on understanding changes in the spatial and temporal distribution of water on Earth using satellite geodetic techniques.</p>
+<p class="bio" style="margin-top:10px">I develop mathematical models to describe and predict these changes, with the aim of improving our understanding of hydrological processes and supporting sustainable water resources management.</p>
+<div class="profiles" role="group" aria-label="Professional profiles">
+<a href="https://scholar.google.com/scholar?q=author%3A%22Alireza+Sobouti%22" target="_blank" rel="noopener noreferrer">Google Scholar search</a>
+<a href="https://orcid.org/0009-0005-0635-8657" target="_blank" rel="noopener noreferrer">ORCID</a>
+<a href="https://www.researchgate.net/profile/Alireza-Sobouti" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+<a href="https://www.linkedin.com/in/alireza-sobouti-19a731212" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/alireza-sobouti" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div><img src="profile.png" alt="Alireza Sobouti"></div></div>
+<div class="wrap">
+<section id="education"><h2>Education</h2><div class="degrees"></div></section>
+<section id="activity"><div class="row"><h2>Academic activity</h2><div class="filters"><input type="search" aria-label="Search activities" placeholder="Search activities"><select aria-label="Filter by year"><option value="">All years</option></select></div></div>
+<div class="filters" id="types"></div><div class="count" aria-live="polite"></div><div id="results"></div></section>
+<section id="blog"><h2>Blog</h2><p class="sub">Personal notes from research, travel and everyday life.</p><div id="posts"></div></section>
+</div></main>
+<div class="wrap"><article hidden></article>
+<footer id="contact"><div><b>Alireza Sobouti</b><br>Institute of Geodesy · University of Stuttgart</div><div><a href="https://www.gis.uni-stuttgart.de/team/Sobouti/">University contact →</a><a href="https://github.com/alireza-sobouti">GitHub →</a></div></footer></div>
+<script id="records" type="application/json">
+[
+  {
+    "id": "bsc",
+    "date": "2011",
+    "kind": "Education",
+    "title": "BSc in Surveying Engineering",
+    "place": "University of Zanjan",
+    "body": "My undergraduate studies in surveying engineering introduced me to measuring and mapping the Earth.",
+    "url": "",
+    "related": "",
+    "label": ""
+  },
+  {
+    "id": "msc",
+    "date": "2014",
+    "kind": "Education",
+    "title": "MSc in Geodesy",
+    "place": "University of Tehran",
+    "body": "I completed my master’s degree in geodesy at the University of Tehran.",
+    "url": "",
+    "related": "",
+    "label": ""
+  },
+  {
+    "id": "munich-visit",
+    "date": "2022-10",
+    "kind": "Employment",
+    "title": "Visiting researcher",
+    "place": "LMU Munich",
+    "body": "I joined Ludwig Maximilian University of Munich as a visiting researcher.",
+    "url": "",
+    "related": "munich",
+    "label": ""
+  },
+  {
+    "id": "munich",
+    "date": "2023-05",
+    "kind": "Employment",
+    "title": "Research associate",
+    "place": "LMU Munich",
+    "body": "I worked as a research associate at Ludwig Maximilian University of Munich from May 2023 to May 2025.",
+    "url": "",
+    "related": "",
+    "label": "May 2023 – May 2025"
+  },
+  {
+    "id": "stuttgart",
+    "date": "2025-08-05",
+    "kind": "Employment",
+    "title": "Research associate",
+    "place": "University of Stuttgart",
+    "body": "I joined the Institute of Geodesy to study how satellite gravity missions can help us understand water storage and runoff.",
+    "url": "",
+    "related": "sing",
+    "label": "Aug 2025 – present"
+  },
+  {
+    "id": "sing",
+    "date": "2025-08",
+    "kind": "Project",
+    "title": "ESA SING project",
+    "place": "University of Stuttgart",
+    "body": "How well can future satellite gravity missions resolve water storage changes at the scale of a river basin? My work compares GRACE-C, NGGM and MAGIC for estimating total drainable water storage.",
+    "url": "",
+    "related": "egu26",
+    "label": ""
+  },
+  {
+    "id": "phd",
+    "date": "2026",
+    "kind": "Education",
+    "title": "PhD in Geodesy",
+    "place": "University of Tehran",
+    "body": "My doctoral research used InSAR to study deformation in the western Makran subduction zone. I used geodetic inversion to investigate how strongly the plate interface is coupled.",
+    "url": "",
+    "related": "makran",
+    "label": ""
+  },
+  {
+    "id": "egu25",
+    "date": "2025-04-27",
+    "kind": "Conference",
+    "title": "Partial coupling in low-seismicity subduction areas: an example of the western Makran subduction zone",
+    "place": "EGU General Assembly · Vienna, Austria",
+    "body": "Conference abstract EGU25-18246\n\nA. Sobouti, S. Samiei-Esfahany, M. A. Sharifi, A. Abolghasem, A. Bahroudi and A. Friedrich\n\nWe investigated whether slow surface deformation can reveal coupling where relatively few earthquakes are recorded.",
+    "url": "https://doi.org/10.5194/egusphere-egu25-18246",
+    "related": "makran",
+    "label": "27 Apr – 2 May 2025"
+  },
+  {
+    "id": "makran",
+    "date": "2025-09-18",
+    "kind": "Publication",
+    "title": "Kinematics of the Western Makran Subduction Zone: Insights From InSAR Analysis of Interseismic Coupling",
+    "place": "Journal of Geophysical Research: Solid Earth",
+    "body": "A. Sobouti, S. Samiei Esfahany, M. A. Sharifi, A. M. Abolghasem, A. Bahroudi and A. M. Friedrich\n\nVolume 130, e2025JB031167 (2025)\n\nWe used satellite radar interferometry to examine surface deformation between earthquakes and investigate how the Arabian and Eurasian plates interact beneath southern Iran.",
+    "url": "https://doi.org/10.1029/2025JB031167",
+    "related": "egu25,phd",
+    "label": ""
+  },
+  {
+    "id": "egu26",
+    "date": "2026-05-03",
+    "kind": "Conference",
+    "title": "Assessing the Potential of Next-Generation Gravity Missions for Estimating Total Drainable Water Storage",
+    "place": "EGU General Assembly · Vienna, Austria",
+    "body": "Conference abstract EGU26-5720\n\nA. Sobouti, M. J. Tourian, P. Saemian, C. Xiao, B. Kitambo and N. Sneeuw\n\nThis work explores how satellite gravimetry can improve estimates of the water stored in a river basin that can drain into its river network.",
+    "url": "https://doi.org/10.5194/egusphere-egu26-5720",
+    "related": "sing",
+    "label": ""
+  },
+  {
+    "id": "pg",
+    "date": "2026-10",
+    "kind": "Teaching",
+    "title": "Physical Geodesy",
+    "place": "University of Stuttgart · Teaching assistant",
+    "body": "Practical exercises in physical geodesy, including gravity measurements and instrument drift.",
+    "url": "",
+    "related": "",
+    "label": "Winter 2026/27"
+  },
+  {
+    "id": "rs",
+    "date": "2026-10",
+    "kind": "Teaching",
+    "title": "Reference Systems",
+    "place": "University of Stuttgart · Teaching assistant",
+    "body": "Practical exercises on terrestrial reference frames, Helmert transformations and ellipsoidal geometry.",
+    "url": "",
+    "related": "",
+    "label": "Winter 2026/27"
+  },
+  {
+    "id": "gravity-lab",
+    "date": "2026-11-09",
+    "kind": "Teaching",
+    "title": "Gravimetry laboratory",
+    "place": "University of Stuttgart",
+    "body": "Students measured gravity at three stations and examined the effect of instrumental drift on relative gravity observations.",
+    "url": "",
+    "related": "pg",
+    "label": ""
+  },
+  {
+    "id": "issi",
+    "date": "2026-11-06",
+    "kind": "Collaboration",
+    "title": "ISSI MAGIC-EL kick-off meeting",
+    "place": "International Space Science Institute",
+    "body": "The first team meeting for the MAGIC-EL collaboration on satellite gravimetry.",
+    "url": "",
+    "related": "sing",
+    "label": ""
+  }
+]</script>
+<script>
+const $=s=>document.querySelector(s), records=JSON.parse($('#records').textContent).sort((a,b)=>b.date.localeCompare(a.date))
+const academic=records.filter(r=>r.kind!=='Blog'), stories=records.filter(r=>r.kind==='Blog')
+const esc=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const date=r=>esc(r.label||(r.date.length<7?r.date:new Date(r.date+'T12:00:00'.replace(/^T/,r.date.length===7?'-01T':'T')).toLocaleDateString('en-GB',{year:'numeric',month:'short',day:r.date.length===10?'numeric':undefined})))
+const link=r=>'#entry/'+encodeURIComponent(r.id)
+const external=r=>/^https?:\/\//i.test(r.url)?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+(r.url.includes('doi.org/')?'DOI':'Resource')+' →</a>':''
+const related=r=>(r.related||'').split(',').map(id=>records.find(x=>x.id===id.trim())).filter(Boolean)
+const svg=$('svg')
+for(let i=0;i<36;i++){
+ const p=document.createElementNS(svg.namespaceURI,'path')
+ let d=''
+ for(let j=0;j<=180;j++){
+ const t=j*Math.PI/90,R=(22+i*9)*(1+.12*Math.sin(3*t+i*.05)+.06*Math.sin(5*t))
+ d+=(j?'L':'M')+(330+R*1.14*Math.cos(t))+','+(163+R*.8*Math.sin(t))
+ }
+ p.setAttribute('d',d+'Z');svg.append(p)
+}
+$('.degrees').innerHTML=academic.filter(r=>r.kind==='Education').map(r=>`<a class="degree" href="${link(r)}" target="_blank" rel="noopener"><time>${date(r)}</time><b>${esc(r.title)}</b><span class="sub">${esc(r.place)} →</span></a>`).join('')
+const search=$('input'),years=$('select'),types=$('#types')
+let kind='All'
+for(const y of new Set(academic.map(r=>r.date.slice(0,4)).filter(Boolean)))years.add(new Option(y,y))
+function render(){
+ const list=academic.filter(r=>(kind==='All'||r.kind===kind)&&r.date.startsWith(years.value)&&[r.title,r.body,r.place,r.kind,r.label,r.date].join(' ').toLowerCase().includes(search.value.trim().toLowerCase()))
+ for(const b of types.children)b.setAttribute('aria-pressed',String(b.value===kind))
+ $('.count').textContent=list.length+' '+(list.length===1?'entry':'entries')
+ let prev=''
+ const today=new Date().toLocaleDateString('sv-SE')
+ if(years.value&&kind==='All'&&!search.value&&list.length){
+ const summary=[...new Set(list.map(r=>r.kind))].map(k=>k+' × '+list.filter(r=>r.kind===k).length)
+ $('.count').textContent+=' · '+summary.join(' · ')
+ }
+ $('#results').innerHTML=list.map(r=>{
+ const y=r.date>today?'Upcoming':r.date.slice(0,4)||'Earlier',heading=y===prev?'':'<h3 class="year">'+esc(y)+'</h3>';prev=y
+ return heading+`<div class="entry"><time>${date(r)}</time><div><span class="label">${esc(r.kind)}</span><a href="${link(r)}" target="_blank" rel="noopener"><strong>${esc(r.title)}</strong></a><p class="sub">${esc(r.place)}</p><div class="links"><a target="_blank" rel="noopener" href="${link(r)}">Details →</a>${external(r)}</div></div><a href="${link(r)}" target="_blank" rel="noopener" aria-label="Open details">→</a></div>`
+ }).join('')||'<p>No matching entries. Try another term or clear the filters.</p>'
+}
+function reset(k){kind=k;years.value='';search.value='';render()}
+for(const k of ['All',...new Set(academic.map(r=>r.kind))]){
+ const b=document.createElement('button');b.value=k;b.textContent=k;b.onclick=()=>{kind=k;render();history.replaceState(null,'','#activity')};types.append(b)
+}
+search.oninput=years.onchange=render
+$('#posts').innerHTML=stories.map(r=>`<div class="story" dir="auto"><time>${date(r)}</time><h3 dir="auto">${esc(r.title)}</h3><p dir="auto">${esc(r.body.slice(0,185))}${r.body.length>185?'…':''}</p><a href="${link(r)}" target="_blank" rel="noopener">Read post →</a></div>`).join('')||'<div class="story"><span class="label">Personal blog</span><h3>Between the measurements</h3><p>Here I’ll share the stories behind the research and the occasional detour beyond geodesy.</p></div>'
+function route(){
+ const h=({'#stories':'#blog','#career':'#education'})[location.hash]||location.hash,detail=h.startsWith('#entry/'),a=$('article')
+ $('#home').hidden=detail;a.hidden=!detail
+ document.title='Alireza Sobouti | Hydrogeodesy'
+ if(detail){
+ const r=records.find(x=>link(x)===h)
+ if(!r){a.innerHTML='<a href="#activity">Entry unavailable. Return to the timeline</a>';return}
+ document.title=r.title+' | Alireza Sobouti'
+ const blog=r.kind==='Blog',rel=related(r)
+ a.innerHTML=`<a href="${blog?'#blog':'#activity'}">← ${blog?'Blog':'Academic activity'}</a><p class="label" style="margin-top:36px">${esc(r.kind)} · ${date(r)}</p><h1 dir="auto">${esc(r.title)}</h1><p class="sub" dir="auto">${esc(r.place)}</p><div class="body" dir="auto">${esc(r.body)}</div>${external(r)}${rel.length?'<aside><b>Related entries</b>'+rel.map(x=>'<a target="_blank" rel="noopener" href="'+link(x)+'">'+esc(x.title)+' →</a>').join('')+'</aside>':''}`
+ window.scrollTo(0,0);return
+ }
+ const k={'#publications':'Publication','#teaching':'Teaching'}[h]
+ reset(k||'All')
+ if(h)document.getElementById(k?'activity':h.slice(1))?.scrollIntoView()
+}
+window.onhashchange=route
+document.querySelectorAll('nav div a').forEach(el=>el.onclick=()=>{if(el.hash===location.hash)route()})
+route()
+</script></body></html>
