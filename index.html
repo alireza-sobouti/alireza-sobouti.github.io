@@ -15,7 +15,7 @@ h2{font-size:clamp(30px,4vw,39px);letter-spacing:-1px;margin-bottom:12px}
 .hero{background:#f1f7f6;position:relative;overflow:hidden;border-block:1px solid #e2ece9}
 .hero svg{position:absolute;height:100%;width:48%;right:0;top:0;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 36%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr 26%;align-items:center;gap:8%;padding:50px 0}
-img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 6px #ffffffcc}
+img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;box-shadow:0 0 0 6px #ffffffcc}
 .label,time,.count{font:600 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px;color:var(--sea)}
 .bio{max-width:670px;margin-top:20px;line-height:1.75}.sub{color:var(--gray);font-size:15px}
 section{padding:43px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}
@@ -41,20 +41,54 @@ footer{padding:34px 0 50px;font-size:14px}#contact a{margin-right:15px}
 .profiles a{display:inline-flex;align-items:center;min-height:36px;gap:6px}
 .profiles a:after{content:"";width:9px;height:9px;background:currentColor;clip-path:polygon(15% 0,100% 0,100% 85%,83% 85%,83% 29%,12% 100%,0 88%,71% 17%,15% 17%)}
 @media(max-width:740px){.profiles{gap:4px 18px}.profiles a{min-height:42px}}
+.research-areas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.research-areas span {
+    display: inline-block;
+    padding: 6px 16px;
+    background: #e0efed;
+    border: 1px solid #b8d8d3;
+    border-radius: 7px;
+    color: #075e59;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+@media (max-width: 740px) {
+    .research-areas {
+        gap: 8px;
+    }
+
+    .research-areas span {
+        font-size: 14px;
+        padding: 5px 12px;
+    }
+}
 </style></head>
 <body>
-<nav class="wrap"><a href="#about">Alireza Sobouti<span>.</span></a><div><a href="#about">About</a><a href="#education">Education</a><a href="#activity">Activity</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div></nav>
+<nav class="wrap"><a href="#about">Welcome to my academic homepage!</a><div><a href="#about">About</a><a href="#education">Education</a><a href="#activity">Activity</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div></nav>
 <main id="home">
 <div class="hero" id="about">
 <svg viewBox="0 0 510 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#bfdad5" stroke-width=".85"></svg>
 <div class="wrap"><div>
-<div class="label">Hydrogeodesy · Satellite Gravimetry · InSAR</div>
+<!-- <div class="label">Hydrogeodesy · Satellite Gravimetry · InSAR</div> -->
 <h1>Alireza Sobouti<small>, PhD</small></h1>
 <p class="sub">Research Associate · Institute of Geodesy · University of Stuttgart</p>
-<p class="bio">My research focuses on understanding changes in the spatial and temporal distribution of water on Earth using satellite geodetic techniques.</p>
-<p class="bio" style="margin-top:10px">I develop mathematical models to describe and predict these changes, with the aim of improving our understanding of hydrological processes and supporting sustainable water resources management.</p>
+<div class="research-areas">
+    <span>Hydrogeodesy</span>
+    <span>Satellite Gravimetry</span>
+    <span>InSAR</span>
+</div>
+<p class="bio">My research focuses on understanding changes in the spatial and temporal distribution of water on Earth using satellite geodetic techniques. 
+  I develop mathematical models to describe and predict these changes, with the aim of improving our understanding of hydrological processes and supporting sustainable water resources management.</p>
 <div class="profiles" role="group" aria-label="Professional profiles">
-<a href="https://scholar.google.com/scholar?q=author%3A%22Alireza+Sobouti%22" target="_blank" rel="noopener noreferrer">Google Scholar search</a>
+<a href="https://scholar.google.com/citations?user=w_4F0OIAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar search</a>
 <a href="https://orcid.org/0009-0005-0635-8657" target="_blank" rel="noopener noreferrer">ORCID</a>
 <a href="https://www.researchgate.net/profile/Alireza-Sobouti" target="_blank" rel="noopener noreferrer">ResearchGate</a>
 <a href="https://www.linkedin.com/in/alireza-sobouti-19a731212" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -100,18 +134,18 @@ footer{padding:34px 0 50px;font-size:14px}#contact a{margin-right:15px}
     "title": "Visiting researcher",
     "place": "LMU Munich",
     "body": "I joined Ludwig Maximilian University of Munich as a visiting researcher.",
-    "url": "",
+    "url": "https://www.en.geologie.geowissenschaften.uni-muenchen.de/people/visiting_scientists/alireza-sobouti/index.html",
     "related": "munich",
-    "label": ""
+    "label": "Oct 2022 – July 2025"
   },
   {
     "id": "munich",
     "date": "2023-05",
     "kind": "Employment",
-    "title": "Research associate",
+    "title": "Research Associate",
     "place": "LMU Munich",
     "body": "I worked as a research associate at Ludwig Maximilian University of Munich from May 2023 to May 2025.",
-    "url": "",
+    "url": "https://www.en.geologie.geowissenschaften.uni-muenchen.de/people/visiting_scientists/alireza-sobouti/index.html",
     "related": "",
     "label": "May 2023 – May 2025"
   },
@@ -119,24 +153,24 @@ footer{padding:34px 0 50px;font-size:14px}#contact a{margin-right:15px}
     "id": "stuttgart",
     "date": "2025-08-05",
     "kind": "Employment",
-    "title": "Research associate",
-    "place": "University of Stuttgart",
-    "body": "I joined the Institute of Geodesy to study how satellite gravity missions can help us understand water storage and runoff.",
-    "url": "",
-    "related": "sing",
-    "label": "Aug 2025 – present"
-  },
+    "title": "Research Associate",
+    "place": "Institute of Geodesy, University of Stuttgart, Germany",
+    "body": "My postdoctoral research focuses on the application of satellite gravimetry to hydrological studies within the framework of the ESA-funded SING project. I investigate the potential of next-generation satellite gravity missions, including NGGM and MAGIC, for improving the estimation of terrestrial water storage and understanding the relationship between water storage and runoff.",
+    "url": "https://www.gis.uni-stuttgart.de/en/team/Sobouti/",
+    "related": "sing,egu26",
+    "label": "August 2025 – Present"
+},
   {
     "id": "sing",
-    "date": "2025-08",
+    "date": "2025-08-06",
     "kind": "Project",
-    "title": "ESA SING project",
-    "place": "University of Stuttgart",
-    "body": "How well can future satellite gravity missions resolve water storage changes at the scale of a river basin? My work compares GRACE-C, NGGM and MAGIC for estimating total drainable water storage.",
-    "url": "",
-    "related": "egu26",
-    "label": ""
-  },
+    "title": "ESA SING Project",
+    "place": "European Space Agency (ESA)",
+    "body": "The SING project investigates the scientific and societal benefits of next-generation satellite gravity missions, particularly NGGM and MAGIC, across different Earth science applications.\n\nMy contribution focuses on hydrogeodesy and the assessment of the added value of future satellite gravity missions for hydrological applications.\n\nResearch objectives\n\n• Quantifying improvements in the estimation of total drainable water storage (TDWS).\n• Investigating the relationship between terrestrial water storage and runoff.\n• Developing predictive runoff–storage models.\n• Identifying spatial and temporal storage dynamics relevant to runoff generation.\n• Assessing the added value of NGGM and MAGIC compared with GRACE-C.\n\nThe ultimate objective is to translate improvements in satellite gravimetry into information that supports sustainable water resources management.",
+    "url": "https://www.esa-sing.org/",
+    "related": "stuttgart,egu26",
+    "label": "August 2025 – Present"
+},
   {
     "id": "phd",
     "date": "2026",
@@ -203,28 +237,18 @@ footer{padding:34px 0 50px;font-size:14px}#contact a{margin-right:15px}
     "related": "",
     "label": "Winter 2026/27"
   },
-  {
-    "id": "gravity-lab",
-    "date": "2026-11-09",
-    "kind": "Teaching",
-    "title": "Gravimetry laboratory",
-    "place": "University of Stuttgart",
-    "body": "Students measured gravity at three stations and examined the effect of instrumental drift on relative gravity observations.",
-    "url": "",
-    "related": "pg",
-    "label": ""
-  },
+
   {
     "id": "issi",
-    "date": "2026-11-06",
-    "kind": "Collaboration",
-    "title": "ISSI MAGIC-EL kick-off meeting",
-    "place": "International Space Science Institute",
-    "body": "The first team meeting for the MAGIC-EL collaboration on satellite gravimetry.",
-    "url": "",
+    "date": "2026-07",
+    "kind": "Project",
+    "title": "MAGIC-EL – Multi-Mission Water Storage Estimation",
+    "place": "International Space Science Institute (ISSI), Bern, Switzerland",
+    "body": "I am a member of the ISSI International Team 26-692 as an Early Career Researcher (ECR).\n\nMAGIC-EL is a two-year international research project aimed at improving the estimation of terrestrial water storage variability through the integration of satellite geodetic and hydrological observations.\n\nResearch objectives\n\n• Integrating satellite gravimetry, GNSS, InSAR and hydrological observations.\n• Investigating elastic Earth deformation induced by hydrological loading.\n• Assessing uncertainties associated with Earth structure and loading models.\n• Developing multi-mission approaches for estimating terrestrial water storage across spatial scales.\n• Providing scientific recommendations for next-generation water storage estimation.\n\nProject duration: July 2026 – June 2028.\n\nMy role: Early Career Researcher (ECR).",
+    "url": "https://teams.issibern.ch/magic-el/",
     "related": "sing",
-    "label": ""
-  }
+    "label": "July 2026 – Present"
+}
 ]</script>
 <script>
 const $=s=>document.querySelector(s), records=JSON.parse($('#records').textContent).sort((a,b)=>b.date.localeCompare(a.date))
@@ -232,7 +256,7 @@ const academic=records.filter(r=>r.kind!=='Blog'), stories=records.filter(r=>r.k
 const esc=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const date=r=>esc(r.label||(r.date.length<7?r.date:new Date(r.date+'T12:00:00'.replace(/^T/,r.date.length===7?'-01T':'T')).toLocaleDateString('en-GB',{year:'numeric',month:'short',day:r.date.length===10?'numeric':undefined})))
 const link=r=>'#entry/'+encodeURIComponent(r.id)
-const external=r=>/^https?:\/\//i.test(r.url)?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+(r.url.includes('doi.org/')?'DOI':'Resource')+' →</a>':''
+const external=r=>/^https?:\/\//i.test(r.url)?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+(r.url.includes('doi.org/')?'DOI':r.kind==='Project'?'Project Website':r.kind==='Employment'?'University Profile':'Resource')+' →</a>':''
 const related=r=>(r.related||'').split(',').map(id=>records.find(x=>x.id===id.trim())).filter(Boolean)
 const svg=$('svg')
 for(let i=0;i<36;i++){
